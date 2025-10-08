@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">CursoAndroid2025G1</string>
+    <string name="tvHelloWorld">Hello World!</string>
+    <string name="btnHome">Prueba</string>
 </resources>
